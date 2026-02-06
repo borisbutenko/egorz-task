@@ -1,0 +1,25 @@
+userName: ${BROWSERSTACK_USERNAME}
+accessKey: ${BROWSERSTACK_ACCESS_KEY}
+
+# App uploaded on BrowserStack
+app: bs://sample.app
+
+# Device under test
+platforms:
+  - platformName: android
+    deviceName: Samsung Galaxy S23
+    platformVersion: "13.0"
+
+# Common capabilities and metadata
+browserstackLocal: false
+projectName: Debugging
+buildName: Debug Build 
+sessionName: Debug Build 
+debug: true
+networkLogs: true
+appiumLogs: true
+deviceLogs: true
+video: true
+
+capabilities:
+  automationName: UIAutomator2
